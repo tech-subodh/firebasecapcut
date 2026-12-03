@@ -1,10 +1,12 @@
 {
   "hosting": {
     "public": "public",
-    "ignore": [
-      "firebase.json",
-      "**/.*",
-      "**/node_modules/**"
+    "trailingSlash": false,
+    "rewrites": [
+      {
+        "source": "/cap.json",
+        "destination": "/Cap.json"
+      }
     ]
   }
 }
