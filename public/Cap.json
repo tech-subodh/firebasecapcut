@@ -1,7 +1,7 @@
 {
   "appName": "💝 Love you guys 👋",
-  "version": "37.0.0",
-  "forceUpdate": false,
+  "version": "20.3.0",
+  "forceUpdate": true,
   "updateUrl": "https://bit.ly/4zPDL4F",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
